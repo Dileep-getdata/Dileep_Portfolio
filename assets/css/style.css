@@ -581,7 +581,7 @@ body {
         ),
         #07111f;
 
-    color: var(--white-color);
+    color: teal;
 
     overflow-x: hidden;
 }
