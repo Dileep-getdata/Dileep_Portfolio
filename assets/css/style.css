@@ -924,7 +924,7 @@ header p {
     font-size:
         clamp(1rem, 2vw, 1.35rem);
 
-    color: white;
+    color: teal;
 
     max-width: 800px;
 
@@ -987,7 +987,7 @@ header p {
 
     border-radius: 50%;
 
-    color: white;
+    color: teal;
 
     font-size: 1.3rem;
 
@@ -1093,7 +1093,7 @@ nav ul li a {
         10px 20px;
 
     color:
-        white;
+        teal;
 
     border-radius:
         30px;
@@ -1328,7 +1328,7 @@ nav ul li a:hover::after {
 .about-text p {
 
     color:
-        var(--white-color);
+        teal;
 
     font-size:
         1.08rem;
@@ -1520,7 +1520,7 @@ nav ul li a:hover::after {
 .project-card-content p {
 
     color:
-        var(--white-color);
+        teal;
 
     line-height:
         1.8;
@@ -1912,7 +1912,7 @@ nav ul li a:hover::after {
 .contact-form > p {
 
     color:
-        var(--white-color);
+        teal;
 
     margin-bottom:
         30px;
