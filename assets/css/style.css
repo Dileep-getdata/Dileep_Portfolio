@@ -1093,7 +1093,7 @@ nav ul li a {
         10px 20px;
 
     color:
-        var(--white-color);
+        transparent;
 
     border-radius:
         30px;
