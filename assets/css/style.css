@@ -772,7 +772,7 @@ header {
     background:
         radial-gradient(
             circle at center,
-            rgba(41,182,246,0.07),
+            rgba(184, 134, 11,0.07),
             transparent 45%
         );
 
@@ -924,7 +924,7 @@ header p {
     font-size:
         clamp(1rem, 2vw, 1.35rem);
 
-    color: darkgoldenrod;
+    color: darkgray;
 
     max-width: 800px;
 
@@ -987,7 +987,7 @@ header p {
 
     border-radius: 50%;
 
-    color: darkgoldenrod;
+    color: white;
 
     font-size: 1.3rem;
 
@@ -1093,7 +1093,7 @@ nav ul li a {
         10px 20px;
 
     color:
-        darkgoldenrod;
+        darkgray;
 
     border-radius:
         30px;
@@ -1328,7 +1328,7 @@ nav ul li a:hover::after {
 .about-text p {
 
     color:
-        darkgoldenrod;
+        darkgray;
 
     font-size:
         1.08rem;
@@ -1520,7 +1520,7 @@ nav ul li a:hover::after {
 .project-card-content p {
 
     color:
-        darkgoldenrod;
+        darkgray;
 
     line-height:
         1.8;
@@ -1817,7 +1817,7 @@ nav ul li a:hover::after {
         11px 0 11px 22px;
 
     color:
-        darkgoldenrod;
+        darkgray;
 
     border-bottom:
         1px solid
