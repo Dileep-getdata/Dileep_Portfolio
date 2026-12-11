@@ -924,7 +924,7 @@ header p {
     font-size:
         clamp(1rem, 2vw, 1.35rem);
 
-    color: transparent;
+    color: white;
 
     max-width: 800px;
 
@@ -1093,7 +1093,7 @@ nav ul li a {
         10px 20px;
 
     color:
-        transparent;
+        white;
 
     border-radius:
         30px;
